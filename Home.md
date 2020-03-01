@@ -1,4 +1,6 @@
 ## Welcome to the buff-overflow wiki!
+
+### Introduction
 We are planning on analyzing and visualizing Uber Data
 
 ### Team Name
