@@ -4,7 +4,7 @@
 2. Testing :- Python Unit Testing (unittest) 
 1. REST API :- Flask
 2. Database :- MongoDB
-3. Frontend :- D3
+3. Frontend :- D3, React
 4. Production Environment :- AWS
 5. CI/CD :- Travis
 6. Production monitoring :- 
