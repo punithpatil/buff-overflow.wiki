@@ -12,10 +12,6 @@ Actual Velocity: 19<br/>
 Goal: User should be able to view the sample website<br/>
 Burndown: <Punith's Link>
 ___
-Velocity for each iteration was calculated by summing up the story points of that iteration. The actual velocity of each iteration changed from the estimated velocity as the time taken to complete the stories were sometimes more/less than what we had planned. Based on Interation 0 and Iteration 1, the average velocity of our team is 21. To predict the number of iterations needed, we calculated the velocity confidence interval through a free agile tool called [Mountain Goat](https://www.mountaingoatsoftware.com/) and results are shown below
-
-![image](https://user-images.githubusercontent.com/7525404/76723334-806b3700-670c-11ea-8366-54962deea105.png)
-
 ### Iteration 2
 Duration: 03/08/2020 - 03/14/2020 <br/>
 Estimated Velocity: 19<br/>
@@ -23,6 +19,13 @@ Actual Velocity: 20<br/>
 Goal: User should be able to view Uber driver analytics<br/>
 Burndown: <Punith's Link>
 ___
+### Estimations based on Iterations 0,1 and 2
+Velocity for each iteration was calculated by summing up the story points of that iteration. The actual velocity of each iteration changed from the estimated velocity as the time taken to complete the stories were sometimes more/less than what we had planned. Based on Iteration 0 and Iteration 1, the average velocity of our team is 21. To predict the number of iterations needed, we calculated the velocity confidence interval through a free agile tool called [Mountain Goat](https://www.mountaingoatsoftware.com/) and results are shown below:
+
+![image](https://user-images.githubusercontent.com/7525404/76723334-806b3700-670c-11ea-8366-54962deea105.png)
+
+Since we have a 90% confidence interval for completing approximately 200 story points (Our estimated total story points) in 9 iterations we predict that we need a total of <b>9</b> iterations to complete this project.
+
 ### Iteration 3
 Duration: 03/05/2020 - 03/21/2020 <br/>
 Estimated Velocity: <br/>
