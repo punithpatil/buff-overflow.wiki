@@ -1,0 +1,2 @@
+1. We are using [Trello](https://trello.com/b/TOqABwbJ/project) to keep track of new and existing tasks. Each person is assigned tasks every week and progress is kept track of using Trello and periodic meetings.
+2. We did meet periodically in university libraries to discuss the project tasks breakdown until the COVID-19 outbreak and now we have moved everything online. We have a group on WhatsApp where we communicate and share information. We conduct meetings on zoom periodically.
