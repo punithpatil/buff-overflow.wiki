@@ -3,8 +3,8 @@
 Following is our work allocation
 |Tech Stack | Members |
 |---|---|
-|Front-end|Chandan Naik, Jayadharshini Jaiganesh, Priyanka Umesh Pandit Tailapur|
-|Back-end|Abhinav Gupta, Sravanth Yajamanam, Jayadharshini Jaiganesh, Priyanka Umesh Pandit Tailapur|
+|Frontend|Chandan Naik, Jayadharshini Jaiganesh, Priyanka Umesh Pandit Tailapur|
+|Backend|Abhinav Gupta, Sravanth Yajamanam, Jayadharshini Jaiganesh, Priyanka Umesh Pandit Tailapur|
 |DevOps|Punith Patil|
 
 For each iteration, each team member will be working on their individual component and would also assist others and contribute to the project. Shuffling of work might happen.
