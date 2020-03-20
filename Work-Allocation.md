@@ -1,7 +1,7 @@
 ## Work Allocation
 
 Following is our work allocation
-|Tech Stack | Members |
+|Tasks | Members |
 |---|---|
 |Frontend|Chandan Naik, Jayadharshini Jaiganesh, Priyanka Umesh Pandit Tailapur|
 |Backend|Abhinav Gupta, Sravanth Yajamanam, Jayadharshini Jaiganesh, Priyanka Umesh Pandit Tailapur|
