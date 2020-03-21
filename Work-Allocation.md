@@ -1,5 +1,3 @@
-## Work Allocation
-
 Following is our work allocation
 |Tasks | Members |
 |---|---|
