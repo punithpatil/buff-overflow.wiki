@@ -7,7 +7,8 @@ Following is our work allocation
 |Backend|Abhinav, Sravanth, Jayadharshini, Priyanka|
 |DevOps|Punith|
 
-For each iteration, each team member will be working on their individual component and would also assist others and contribute to the project. Shuffling of work might happen.
+For each iteration, each team member will be working on their individual component and would also assist others and contribute to the project. Shuffling of work might happen. Iteration level work division across team members is available on Trello.
 <br/>
-We've created a spreadsheet for work allocation
+
+High-Level work allocation on Essays and Project Tasks:
 https://docs.google.com/spreadsheets/d/19H3EbvMhviWT-OoSpjADgKIwjl5x4xLrHffhWRc_i9Q/edit?usp=sharing
