@@ -39,3 +39,5 @@ Estimated Velocity: 20<br/>
 Actual Velocity: 19 <br/>
 Goal: Setup up Twitter Dump on MongoDB<br/>
 Burndown: <Punith's Link> <br/>
+
+[Burndown for full project time line.](https://BurndownForTrello.com/share/islq30fgbt)
