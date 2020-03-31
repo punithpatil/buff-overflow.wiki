@@ -1,7 +1,7 @@
 ## Welcome to the buff-overflow wiki!
 
 ### Introduction
-We are planning on build a web app where a user can sign in to his/her Uber account and visualize travel history.
+We are planning on build a web app <   >.
 
 ### Team Name
 BuffOverflow
