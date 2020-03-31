@@ -30,5 +30,5 @@ Since we have a 90% confidence interval for completing approximately 200 story p
 Duration: 03/15/2020 - 03/21/2020 <br/>
 Estimated Velocity: 18<br/>
 Actual Velocity: 17 <br/>
-Goal: Setup Burndown charts and user stories <br/>
+Goal: Setup a sample script using Twitter API<br/>
 Burndown: <Punith's Link> <br/>
