@@ -32,3 +32,10 @@ Estimated Velocity: 18<br/>
 Actual Velocity: 17 <br/>
 Goal: Setup a sample script using Twitter API<br/>
 Burndown: <Punith's Link> <br/>
+
+### Iteration 4
+Duration: 03/22/2020 - 03/28/2020 <br/>
+Estimated Velocity: 20<br/>
+Actual Velocity: 19 <br/>
+Goal: Setup up Twitter Dump on MongoDB<br/>
+Burndown: <Punith's Link> <br/>
