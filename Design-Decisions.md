@@ -1,1 +1,1 @@
-Design Decisions
+Our Web Application is based on Twitter Data Analysis. We will user Twitter Developer Account and extract tweets and dump them in MongoDB instance hosted on Amazon Web Services (EC2 Instance). We are using AWS based on its flexibility, ease of use and variety of features. Our design uses Python Flask as it is a flexible and light-weight micro-framework.
