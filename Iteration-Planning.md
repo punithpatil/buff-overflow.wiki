@@ -27,7 +27,7 @@ Velocity for each iteration was calculated by summing up the story points of tha
 Since we have a 90% confidence interval for completing approximately 200 story points (Our estimated total story points) in 9 iterations we predict that we need a total of <b>9</b> iterations to complete this project.
 
 ### Iteration 3
-Duration: 03/05/2020 - 03/21/2020 <br/>
+Duration: 03/15/2020 - 03/21/2020 <br/>
 Estimated Velocity: <br/>
 Actual Velocity: <br/>
 Goal: <br/>
