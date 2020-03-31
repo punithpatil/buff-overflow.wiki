@@ -12,4 +12,4 @@
 |Build Tool|||
 |Data Persistence|||
 
-We will be updating after exploring options and finding suitable technology for our project
+**_Note: We will be continuously updating after exploring options and finding suitable technology for our project_**
