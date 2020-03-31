@@ -2,21 +2,21 @@
 Duration: 02/23/2020 - 02/29/2020 <br/>
 Estimated Velocity: 22 <br/>
 Actual Velocity: 24 <br/>
-Goal: Setup Production Environment <br/>
+Goal: Setup Project usecases <br/>
 Burndown: <Punith's Link>
 ___
 ### Iteration 1
 Duration: 03/01/2020 - 03/07/2020 <br/>
 Estimated Velocity: 18<br/>
 Actual Velocity: 19<br/>
-Goal: User should be able to view the sample website<br/>
+Goal: Setup Production environment<br/>
 Burndown: <Punith's Link>
 ___
 ### Iteration 2
 Duration: 03/08/2020 - 03/14/2020 <br/>
 Estimated Velocity: 19<br/>
 Actual Velocity: 20<br/>
-Goal: User should be able to view Uber driver analytics<br/>
+Goal: User should be able to view the sample website <br/>
 Burndown: <Punith's Link>
 ___
 ### Estimations based on Iterations 0,1 and 2
@@ -28,7 +28,7 @@ Since we have a 90% confidence interval for completing approximately 200 story p
 
 ### Iteration 3
 Duration: 03/15/2020 - 03/21/2020 <br/>
-Estimated Velocity: <br/>
-Actual Velocity: <br/>
-Goal: <br/>
-Burndown: <br/>
+Estimated Velocity: 18<br/>
+Actual Velocity: 17 <br/>
+Goal: Setup Burndown charts and user stories <br/>
+Burndown: <Punith's Link> <br/>
