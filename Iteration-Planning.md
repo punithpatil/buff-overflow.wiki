@@ -40,4 +40,4 @@ Actual Velocity: 19 <br/>
 Goal: Setup up Twitter Dump on MongoDB<br/>
 Burndown: <Punith's Link> <br/>
 
-[Burndown for full project time line.](https://BurndownForTrello.com/share/islq30fgbt)
+[Burndown for full project time line.](https://BurndownForTrello.com/share/islq30fgbt) The graph look off because of the way Burndown for trello works. The stories were completed at the right time, but there is a check box to be ticked to mark completion. This was done somewhere around March 14 which shows up as the steep curve up. 
