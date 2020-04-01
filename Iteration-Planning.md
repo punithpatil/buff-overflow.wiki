@@ -33,7 +33,8 @@ Duration: 03/15/2020 - 03/21/2020 <br/>
 Estimated Velocity: 18<br/>
 Actual Velocity: 17 <br/>
 Goal: Setup a sample script using Twitter API<br/>
-Burndown: <Punith's Link> <br/>
+Burndown: ![Hours Burn Down (3)](https://user-images.githubusercontent.com/10270337/78092053-db975d80-738b-11ea-833c-3cebbd262780.png)
+
 
 ### Iteration 4
 Duration: 03/22/2020 - 03/28/2020 <br/>
