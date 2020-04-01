@@ -3,7 +3,8 @@ Duration: 02/23/2020 - 02/29/2020 <br/>
 Estimated Velocity: 22 <br/>
 Actual Velocity: 24 <br/>
 Goal: Setup Project usecases <br/>
-Burndown: [Link](https://BurndownForTrello.com/share/islq30fgbt)
+Burndown: ![Hours Burn Down 1](https://user-images.githubusercontent.com/10270337/78087171-6ae94480-737d-11ea-9db9-9843c58c3d5d.png)
+
 ___
 ### Iteration 1
 Duration: 03/01/2020 - 03/07/2020 <br/>
