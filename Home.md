@@ -1,5 +1,3 @@
-## Welcome to the buff-overflow wiki!
-
 ### Introduction
 We are planning to build a Flask based web application that can track the status of COVID-19 throughout the world based on Tweets from Twitter
 
