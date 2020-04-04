@@ -10,6 +10,5 @@
 |Production Monitoring|||
 |Queue Messaging|||
 |Build Tool|||
-|Data Persistence|||
 
 **_Note: We will continuously update after exploring each of the options and finding suitable technology for our project_**
