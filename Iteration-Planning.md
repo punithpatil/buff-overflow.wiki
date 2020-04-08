@@ -50,5 +50,6 @@ Duration: 03/29/2020 - 04/04/2020 <br/>
 Estimated Velocity: 19<br/>
 Actual Velocity: 22 <br/>
 Goal: Setup Interactive Map for the user<br/>
-<Punith's Link>
+![Hours Burn Down](https://user-images.githubusercontent.com/10270337/78756534-2b4fc900-7938-11ea-9240-8389b795d46a.png)
+
 
