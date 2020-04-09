@@ -51,5 +51,10 @@ Estimated Velocity: 19<br/>
 Actual Velocity: 22 <br/>
 Goal: Setup Interactive Map for the user<br/>
 ![Hours Burn Down](https://user-images.githubusercontent.com/10270337/78756534-2b4fc900-7938-11ea-9240-8389b795d46a.png)
-
+___
+### Iteration 6
+Duration: 04/05/2020 - 04/11/2020 <br/>
+Estimated Velocity: <br/>
+Actual Velocity: <br/>
+Goal: Setup Interactive Map with Live Tweets<br/>
 
