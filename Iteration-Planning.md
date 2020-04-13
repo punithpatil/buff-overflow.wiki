@@ -57,4 +57,9 @@ Duration: 04/05/2020 - 04/11/2020 <br/>
 Estimated Velocity: <br/>
 Actual Velocity: <br/>
 Goal: Setup Interactive Map with Live Tweets<br/>
-
+___
+### Iteration 7
+Duration: 04/12/2020 - 04/18/2020 <br/>
+Estimated Velocity: <br/>
+Actual Velocity: <br/>
+Goal: Setup Mapbox Plots on AWS & Setup Data Analysis Plots<br/>
