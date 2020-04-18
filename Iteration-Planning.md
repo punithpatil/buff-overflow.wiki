@@ -54,8 +54,8 @@ Goal: Setup Interactive Map for the user<br/>
 ___
 ### Iteration 6
 Duration: 04/05/2020 - 04/11/2020 <br/>
-Estimated Velocity: <br/>
-Actual Velocity: <br/>
+Estimated Velocity: 18<br/>
+Actual Velocity: 18<br/>
 Goal: Setup Interactive Map with Live Tweets<br/>
 ___
 ### Iteration 7
