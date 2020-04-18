@@ -7,7 +7,7 @@
 |Database|MongoDB|Flexibility, Simple, Community Support|
 |Production Environment|AWS|Flexibility, Community Support|
 |CI/CD|Travis||
-|Production Monitoring|||
+|Production Monitoring| Amazon Cloudwatch| Easy integration, Alarm configurations|
 |Queue Messaging|||
 |Build Tool|||
 
