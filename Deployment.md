@@ -9,6 +9,7 @@ Our application is a Flask-based Web application on Twitter Data Analysis. We ha
 7. Setup Twitter Developer Accounts and Tweepy
 8. Setup Mock Tests and Unit Tests
 9. Setup Mapbox Plots on Flask
+10. Setup CloudWatch metrics for AWS EC2 instance
 
 Below are the tools and technologies used in the project until now
 
