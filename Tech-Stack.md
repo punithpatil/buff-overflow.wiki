@@ -1,17 +1,17 @@
 
-|Tech Stack|Technology| Features|
+|Tech Stack|Technology|Status|
 |:---|:---:|:---:|
-|Web application basic form, reporting| MapBox, Flask||
-|Data collection Batch worker|MongoDB||
-|Data analyzer|MongoDB||
-|Unit tests|Python unittest||
-|Data persistence|MongoDB||
-|Rest collaboration internal or API endpoint|Flask||
-|Product environment|AWS||
+|Web application basic form, reporting| MapBox, Flask|Done|
+|Data collection Batch worker|MongoDB|Done|
+|Data analyzer|MongoDB|Done|
+|Unit tests|Python unittest|Done|
+|Data persistence|MongoDB|Done|
+|Rest collaboration internal or API endpoint|Flask|Done|
+|Product environment|AWS|Done|
 |Integration tests|||
-|Using mock objects or any test doubles|||
-|Continuous integration|Travis||
-|Production monitoring instrumenting|Amazon CloudWatch||
-|Acceptance tests|||
+|Using mock objects or any test doubles|MagicMock|Done|
+|Continuous integration|Travis|Done|
+|Production monitoring instrumenting|Amazon CloudWatch|Done|
+|Acceptance tests||Working|
 
 **_Note: We will continuously update after exploring each of the options and finding suitable technology for our project_**
