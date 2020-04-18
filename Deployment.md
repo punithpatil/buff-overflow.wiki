@@ -13,6 +13,6 @@ Our application is a Flask-based Web application on Twitter Data Analysis. We ha
 
 Below are the tools and technologies used in the project until now
 
-![image](https://user-images.githubusercontent.com/7525404/78461404-c79e7500-7685-11ea-918a-f6b9304a452d.png)
+![image](https://user-images.githubusercontent.com/7525404/79671553-37cdf000-8188-11ea-89d4-8c615d4cdfb3.png)
 
 We will update the future architecture diagram iteratively 
