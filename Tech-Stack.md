@@ -2,7 +2,7 @@
 |Tech Stack|Technology|Status|
 |:---|:---:|:---:|
 |Web application basic form, reporting| MapBox, Flask|Done|
-|Data collection Batch worker|Tweepy|Done|
+|Data collection|Tweepy|Done|
 |Data analyzer|MongoDB|Done|
 |Unit tests|Python unittest|Done|
 |Data persistence|MongoDB|Done|
