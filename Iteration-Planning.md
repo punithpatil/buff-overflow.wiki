@@ -66,6 +66,6 @@ Goal: Setup Mapbox Plots on AWS & Setup Data Analysis Plots, and Production Moni
 ___
 ### Iteration 8
 Duration: 04/19/2020 - 04/25/2020 <br/>
-Estimated Velocity: <br/>
-Actual Velocity: <br/>
+Estimated Velocity: 17<br/>
+Actual Velocity: 17<br/>
 Goal: Setup Front-end dashboard by integrating all components and presenatations<br/>
