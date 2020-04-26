@@ -11,9 +11,9 @@ Our application is a Flask-based Web application on Twitter Data Analysis. We ha
 9. Setup Mapbox Plots on Flask
 10. Setup CloudWatch metrics for AWS EC2 instance
 
-Below are the tools and technologies used in the project until now
+### Technologies
 
 ![image](https://user-images.githubusercontent.com/7525404/79671553-37cdf000-8188-11ea-89d4-8c615d4cdfb3.png)
 
-Architecture Diagram
+ ### Architecture Diagram
 ![image](https://user-images.githubusercontent.com/7525404/80295937-5c037100-8734-11ea-96d1-c7b04bbff7d5.png)
