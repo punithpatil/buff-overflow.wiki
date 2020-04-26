@@ -15,4 +15,5 @@ Below are the tools and technologies used in the project until now
 
 ![image](https://user-images.githubusercontent.com/7525404/79671553-37cdf000-8188-11ea-89d4-8c615d4cdfb3.png)
 
-We will update the future architecture diagram iteratively 
+Architecture Diagram
+![image](https://user-images.githubusercontent.com/7525404/80295937-5c037100-8734-11ea-96d1-c7b04bbff7d5.png)
