@@ -73,3 +73,4 @@ Duration: 04/19/2020 - 04/25/2020 <br/>
 Estimated Velocity: 17<br/>
 Actual Velocity: 17<br/>
 Goal: Setup Front-end dashboard by integrating all components and presenatations<br/>
+![Hours Burn Down (2)](https://user-images.githubusercontent.com/10270337/80430517-094cc500-88ac-11ea-9fd9-3a7d459a7f6a.png)
