@@ -57,6 +57,8 @@ Duration: 04/05/2020 - 04/11/2020 <br/>
 Estimated Velocity: 18<br/>
 Actual Velocity: 18<br/>
 Goal: Setup Interactive Map with Live Tweets<br/>
+![Hours Burn Down](https://user-images.githubusercontent.com/10270337/80430313-83307e80-88ab-11ea-9055-3b5f29fbc1bd.png)
+
 ___
 ### Iteration 7
 Duration: 04/12/2020 - 04/18/2020 <br/>
