@@ -65,6 +65,8 @@ Duration: 04/12/2020 - 04/18/2020 <br/>
 Estimated Velocity: 18<br/>
 Actual Velocity: 19<br/>
 Goal: Setup Mapbox Plots on AWS & Setup Data Analysis Plots, and Production Monitoring<br/>
+![Hours Burn Down (1)](https://user-images.githubusercontent.com/10270337/80430427-d276af00-88ab-11ea-9f93-cc35d931d383.png)
+
 ___
 ### Iteration 8
 Duration: 04/19/2020 - 04/25/2020 <br/>
