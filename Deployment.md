@@ -16,4 +16,4 @@ Our application is a Flask-based Web application on Twitter Data Analysis. We ha
 ![image](https://user-images.githubusercontent.com/7525404/79671553-37cdf000-8188-11ea-89d4-8c615d4cdfb3.png)
 
  ### Architecture Diagram
-![image](https://user-images.githubusercontent.com/7525404/80295937-5c037100-8734-11ea-96d1-c7b04bbff7d5.png)
+![image](https://user-images.githubusercontent.com/7525404/80431728-72820780-88af-11ea-9b82-f1a72e66be79.png)
