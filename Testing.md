@@ -13,9 +13,9 @@ For example, our architecture will pull tweets from twitter and push them into a
 | Test Case           | Description                                                                                                                                                                                                | Status      |   |   |
 |---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|---|---|
 | Python virtual env  | Test and ensure that python package versions are locked down                                                       | Broken |   |   |
-| Twitter API Model   | This test is designed to test the expected response from Twitter. Model response developed here will help in integration testing for data base entry                                                       | In progress |   |   |
-| Database API Model  | Similar to the above. A model response from the above test will be used to ensure API will receive response.                                                                                               | In progress |   |   |
-| Front end API Model | Front end which displays data will expect response from the back end API. Testing will  be a challenge as it will involve out of code from different languages. This will require a more clear test plan.  | In Progress |   |   |
+| Twitter API Model   | This test is designed to test the expected response from Twitter. Model response developed here will help in integration testing for data base entry                                                       | Done |   |   |
+| Database API Model  | Similar to the above. A model response from the above test will be used to ensure API will receive response.                                                                                               | Done |   |   |
+| Front end API Model | Front end which displays data will expect response from the back end API. Testing will  be a challenge as it will involve out of code from different languages. This will require a more clear test plan.  | Done |   |   |
 
 
 ## Acceptance testing
