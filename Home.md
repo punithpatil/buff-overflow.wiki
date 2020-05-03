@@ -19,6 +19,12 @@ https://docs.google.com/presentation/d/1dBXmU4-NaxTaxE35kQhRp9yrfMjc5GrpuU6i8uCk
 ### Video Link
 https://youtu.be/-5mGdrEkca4
 
+### Project Tracking
+https://trello.com/b/TOqABwbJ/project
+
+### Work Allocation Tracking
+https://docs.google.com/spreadsheets/d/19H3EbvMhviWT-OoSpjADgKIwjl5x4xLrHffhWRc_i9Q/edit?usp=sharing
+
 ### Production Link
 Our instance is switched off due to low credits. We can start it once we know it is being graded. Sorry for the inconvenience
 
