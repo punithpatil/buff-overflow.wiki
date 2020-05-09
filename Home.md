@@ -29,5 +29,6 @@ https://trello.com/b/TOqABwbJ/project
 https://docs.google.com/spreadsheets/d/19H3EbvMhviWT-OoSpjADgKIwjl5x4xLrHffhWRc_i9Q/edit?usp=sharing
 
 ### Production Link
-Our instance is switched off due to low credits. We can start it once we know it is being graded. Sorry for the inconvenience
+Our instance is switched off due to low credits. We can start it once we know it is being graded. Sorry for the inconvenience. Application is deployed on AWS.
+http://54.158.131.149:5000/ 
 
