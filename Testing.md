@@ -12,12 +12,15 @@ For example, our architecture will pull tweets from twitter and push them into a
 
 | Test Case           | Description                                                                                                                                                                                                | Status      |   |   |
 |---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|---|---|
-| Python virtual env  | Test and ensure that python package versions are locked down                                                       | Broken |   |   |
+| Unit testing public interface|	These are tests where we check the public interfaces of the application.|Done|
+| Unit testing with stdout mocking| Ideally it should have been log statements which were used to debug. However mocking out stdout with a stram object lets us capture it for testing|Done|
 | Twitter API Model   | This test is designed to test the expected response from Twitter. Model response developed here will help in integration testing for data base entry                                                       | Done |   |   |
 | Database API Model  | Similar to the above. A model response from the above test will be used to ensure API will receive response.                                                                                               | Done |   |   |
-| Front end API Model | Front end which displays data will expect response from the back end API. Testing will  be a challenge as it will involve out of code from different languages. This will require a more clear test plan.  | Done |   |   |
-
-
+| Front end API Model | Front end which displays data will expect response from the back end API. Testing will  be a challenge as it will involve out of code from different languages. This will require a more clear test plan.  | Incomplete |   |   |
+| Mongo with Python mock| This test we will use a MagicMock object to respond to monngo queries|Done||
+| Mongo with mongomock| This test uses the mongomock library to integrate with pymongo package. The mongo services is mocked out here. It is cleaner than using a MagicMock object for a spcific function in pymongo|Done||
+| Mongo with mongo service on travis| This test is an attempt at a step above integration test. An acceptance test. Given a mongo service the application should be able to connect, write and retrive data from the mongo service|Done||
+| ||||
 ## Acceptance testing
 
 The design in a work in progress. The ideal scenario will to write a test framework that will perform the real world test with appropriate handling. By handling I mean to have retires for HTTP calls that are done to real resources. Proper failure messages are important to know what part of the setup has failed. External dependencies can not be predicted however testing for them must be still done to strive for a solution where the software is self sufficient.
