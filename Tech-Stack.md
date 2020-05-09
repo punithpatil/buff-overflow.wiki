@@ -10,7 +10,7 @@
 |Product Environment|AWS|Done|
 |Integration Tests|Python Integration Test Tools|Done|[mongomock test](https://github.com/punithpatil/buff-overflow/blob/master/HW6/test_tweet_file.py#L81)|
 |Using Mock Objects or any test doubles|MagicMock|Done|
-|Continuous Integration|Travis|Done|
+|Continuous Integration|Travis|Done| [travis.yml](https://github.com/punithpatil/buff-overflow/blob/master/.travis.yml) [Pull request builds](https://travis-ci.org/github/punithpatil/buff-overflow/pull_requests)
 |Production Monitoring instrumenting|[Amazon CloudWatch](https://user-images.githubusercontent.com/10270337/81487099-6daa4580-9217-11ea-9d60-2df1b5a73659.png)|Done|
 |Acceptance Tests|Python Acceptance Test Tools|Done|[mongo service on travis](https://github.com/punithpatil/buff-overflow/blob/master/HW6/test_tweet_file.py#L95)|
 |Event Collaboration Messaging|NA|NA|
